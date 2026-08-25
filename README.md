@@ -1,16 +1,51 @@
-## Hi there 👋
 
-<!--
-**DaniilBaranov-UNVS/DaniilBaranov-UNVS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://img.shields.io/badge/GAME%20%26%20XR%20DEVELOPER-16213e?style=for-the-badge&labelColor=1a1a2e" height="40"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Daniil Baranov
+
+### `Game & XR Developer` · `3D Artist` · `Engineer`
+
+**Unity** (PC · Mobile · VR · MR) &nbsp;|&nbsp; **Mechatronics** &nbsp;|&nbsp; **3D** (Blender · ZBrush · Substance)
+
+<br/>
+
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white"/>
+
+</div>
+
+<br/>
+
+
+## &nbsp;◆&nbsp; About
+
+> Building immersive interactive experiences across **games**, **extended reality (VR/MR)**, and **mechatronic systems** — from gameplay code and engine architecture to production-ready 3D assets.
+
+  Have universal project-related skills: I participate in both software development (**code**, designing **architecture**, and implementing logic) and **visual content** creation (3D modeling, sculpting, texturing, and asset preparation).
+<br/>
+
+<br/>
+
+## &nbsp;◆&nbsp; Core Expertise
+
+| Domain | Focus |
+|:-------|:------|
+| **Game Development** | Development of games on Unity for PC and mobile platforms, creation of game logic, architecture, and performance optimization. |
+| **XR (VR / MR)** | Development of VR/MR projects, creation of interactive and immersive solutions for XR devices. |
+| **Mechatronics** | Development of game and interactive projects for mechatronic capsules, as well as writing drivers and control logic for hardware modules. |
+| **3D Art** | Modeling, sculpting, texturing — full asset production pipeline |
+
+<br/>
+
+
+## &nbsp;◆&nbsp; Tech Stack 
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white"/> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=c-sharp&logoColor=white"/> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> &nbsp;•&nbsp; <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white"/> <img src="https://img.shields.io/badge/ZBrush-B5B5B5?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/Substance-26261E?style=flat-square&labelColor=#8EDB2F"/> &nbsp;•&nbsp; <img src="https://img.shields.io/badge/PC-1a1a2e?style=flat-square&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/Mobile-3DDC84?style=flat-square&logo=android&logoColor=white"/> <img src="https://img.shields.io/badge/VR-FF6B00?style=flat-square&logo=oculus&logoColor=white"/> <img src="https://img.shields.io/badge/MR-0078D7?style=flat-square&logo=windows&logoColor=white"/>
+
+</div>
