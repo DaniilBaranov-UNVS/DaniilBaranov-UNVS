@@ -1,14 +1,9 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GAME%20%26%20XR%20DEVELOPER-16213e?style=for-the-badge&labelColor=1a1a2e" height="40"/>
+<img src="assets/Intro3.png" alt="Daniil Baranov — Game &amp; XR Developer" width="100%"/>
 
-# Daniil Baranov
-
-### `Game & XR Developer` · `3D Artist` · `Engineer`
-
-**Unity** (PC · Mobile · VR · MR) &nbsp;|&nbsp; **Mechatronics** &nbsp;|&nbsp; **3D** (Blender · ZBrush · Substance)
-
+<br/>
 <br/>
 
 <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
