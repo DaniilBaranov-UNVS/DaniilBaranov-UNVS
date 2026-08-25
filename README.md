@@ -6,16 +6,6 @@
 <br/>
 <br/>
 
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white"/>
-
-</div>
-
-<br/>
-
-
 ## &nbsp;◆&nbsp; About
 
 > Building immersive interactive experiences across **games**, **extended reality (VR/MR)**, and **mechatronic systems** — from gameplay code and engine architecture to production-ready 3D assets.
