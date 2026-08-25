@@ -3,8 +3,6 @@
 
 <img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/DaniilBaranov-UNVS/main/Intro3.png" alt="Daniil Baranov — Game &amp; XR Developer" width="100%"/>
 
-<br/>
-<br/>
 
 ## &nbsp;◆&nbsp; About
 
