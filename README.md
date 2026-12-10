@@ -1,15 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/header-light.png"/>
-  <img src="images/header-light.png" width="100%" alt="Daniil Baranov, game developer: Unity, Unreal, XR, Moscow. Open to work. I build games and XR experiences — from gameplay code to the last pixel of UI. Gameplay and enemy AI, menus and HUD, VR and MR for Meta Quest, editor tools and games that talk to real hardware. Work: Lab Assistant at RTU MIREA. Team: lead developer at Avos'Ka Games. Teach: Unity course for junior students. 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, Epic AI MegaJam 2026."/>
+  <source media="(prefers-color-scheme: dark)" srcset="images/intro-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/intro-light.png"/>
+  <img src="images/intro-light.png" width="100%" alt="Daniil Baranov, game developer, Moscow. I build games and XR experiences — from gameplay code to the last pixel of UI. Developer at Avos'Ka Games, an indie studio of four: mostly code, some UI. Unity, Unreal, XR. Open to work."/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/profile-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/profile-light.png"/>
-  <img src="images/profile-light.png" width="100%" alt="What I do: gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware, UI and teaching. Stack: OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, DLSS, Epic Online Services, Git, Blender, Substance Painter, Claude Code, Codex."/>
+  <source media="(prefers-color-scheme: dark)" srcset="images/index-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/index-light.png"/>
+  <img src="images/index-light.png" width="100%" alt="What I do: gameplay and AI, VR and MR, online co-op, game UI, editor tools, hardware. Record: 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, Epic AI MegaJam 2026 with RSale. Stack: Unity 6, Unreal Engine 5, C#, C++, HLSL, Python, OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, DLSS, Epic Online Services, Git, Blender, Substance Painter, Claude Code, Codex."/>
 </picture>
 
 <sub>
