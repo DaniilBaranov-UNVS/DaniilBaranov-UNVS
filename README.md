@@ -1,12 +1,22 @@
 <div align="center">
 
-<img src="Intro3.png" alt="Daniil Baranov — Game &amp; XR Developer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/hero-light.png"/>
+  <img src="images/hero-light.png" width="100%" alt="Daniil Baranov. Game developer: Unity, Unreal, XR. I write gameplay code, design game UI and make games work in VR and on real hardware. Lead developer at Avos'Ka Games — our games won one marathon and took 3rd place at another."/>
+</picture>
 
-<img src="images/hero.png" width="100%" alt="About me. Game developer: Unity, Unreal, XR. I write gameplay code, design game UI and make games work in VR and on real hardware. Lead developer at Avos'Ka Games — our games won one marathon and took 3rd place at another."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/highlights-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/highlights-light.png"/>
+  <img src="images/highlights-light.png" width="100%" alt="Highlights. Winner of CyberSmena: Moscow — Indonesia (Wings of Freedom). 3rd place at CyberSmena: Moscow — China (Luoyang Twins). Epic AI MegaJam 2026: Already On My Way, made together with RSale. Lead developer at Avos'Ka Games, an indie team of four."/>
+</picture>
 
-<img src="images/highlights.png" width="100%" alt="Highlights. Winner of CyberSmena: Moscow — Indonesia (Wings of Freedom). 3rd place at CyberSmena: Moscow — China (Luoyang Twins). Epic AI MegaJam 2026: Already On My Way, made together with RSale. Lead developer at Avos'Ka Games, an indie team of four."/>
-
-<img src="images/skills.png" width="100%" alt="What I do. Gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware integration, UI, 3D and teaching."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/skills-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/skills-light.png"/>
+  <img src="images/skills-light.png" width="100%" alt="What I do. Gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware integration, UI, 3D and teaching."/>
+</picture>
 
 <br/>
 
@@ -28,10 +38,6 @@
 <img src="https://img.shields.io/badge/Claude_Code_·_Codex-6B4FBB?style=for-the-badge" alt="Claude Code and Codex"/>
 
 <br/><br/>
-
-<img src="images/experience.png" width="100%" alt="Experience. Lab Assistant at RTU MIREA since April 2026: games and VR/MR projects, hardware integration, 3D assets, Unity course for junior students. Lead Developer at Avos'Ka Games since October 2026. Bachelor student at RTU MIREA, expected graduation 2028."/>
-
-<br/>
 
 <a href="https://avoska-games.tech"><img src="https://img.shields.io/badge/Studio-avoska--games.tech-7B6CF6?style=for-the-badge" alt="Studio website"/></a>
 <a href="https://avoska-games.itch.io"><img src="https://img.shields.io/badge/Play-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
