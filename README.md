@@ -1,15 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/about-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/about-light.png"/>
-  <img src="images/about-light.png" width="100%" alt="Daniil Baranov, game developer: Unity, Unreal, XR, Moscow. Open to work. Gameplay, game UI and VR — from the first prototype to a marathon-winning build. I write gameplay and enemy AI, design menus and HUD, build VR and MR for Meta Quest and connect games to real hardware. Now: Lab Assistant at RTU MIREA, lead of Avos'Ka Games (team of 4), Unity course for juniors. 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, Epic AI MegaJam 2026 with RSale, a team of four that I lead. Open to work."/>
+  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/header-light.png"/>
+  <img src="images/header-light.png" width="100%" alt="Daniil Baranov, game developer: Unity, Unreal, XR, Moscow. Open to work. I build games and XR experiences — from gameplay code to the last pixel of UI. Gameplay and enemy AI, menus and HUD, VR and MR for Meta Quest, editor tools and games that talk to real hardware. Work: Lab Assistant at RTU MIREA. Team: lead developer at Avos'Ka Games. Teach: Unity course for junior students. 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, Epic AI MegaJam 2026."/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/skills-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/skills-light.png"/>
-  <img src="images/skills-light.png" width="100%" alt="What I do: gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware, UI and teaching. Stack: OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, DLSS, Epic Online Services, Git, Blender, Substance Painter, Claude Code, Codex."/>
+  <source media="(prefers-color-scheme: dark)" srcset="images/profile-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/profile-light.png"/>
+  <img src="images/profile-light.png" width="100%" alt="What I do: gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware, UI and teaching. Stack: OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, DLSS, Epic Online Services, Git, Blender, Substance Painter, Claude Code, Codex."/>
 </picture>
 
 <sub>
