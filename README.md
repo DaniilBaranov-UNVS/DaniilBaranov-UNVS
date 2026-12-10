@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="images/card-hello.png" width="100%" alt="Daniil Baranov, game developer, Moscow. Open to work. I build games and XR experiences — from gameplay code to the last pixel of UI. Developer at Avos'Ka Games, an indie studio of four: mostly code, some UI. Unity 6, Unreal Engine 5, C#, C++, Meta Quest. 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, Epic AI MegaJam 2026 with RSale."/>
-
-<img src="images/card-work.png" width="100%" alt="What I do: gameplay and AI, VR and MR, online co-op, game UI, editor tools, hardware. Stack: Unity 6, Unreal Engine 5, C#, C++, HLSL, Python, OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, Epic Online Services, Git, Blender, Substance Painter, Claude Code."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/daniil-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/daniil-light.png"/>
+  <img src="images/daniil-light.png" width="100%" alt="Daniil Baranov, game developer, Moscow. Open to work. I build games and XR experiences — from gameplay code to the last pixel of UI. Developer at Avos'Ka Games, an indie studio of four: mostly code, some UI. What I do: gameplay and AI, VR and MR, online co-op, game UI, editor tools, hardware. Stack: Unity 6, Unreal Engine 5, C#, C++, HLSL, Python, OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Epic Online Services, Git, Blender, Substance Painter, Claude Code. Game jams: 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, took part in Epic AI MegaJam with RSale."/>
+</picture>
 
 <sub>
 <a href="https://avoska-games.tech">avoska-games.tech</a> &nbsp;·&nbsp;
