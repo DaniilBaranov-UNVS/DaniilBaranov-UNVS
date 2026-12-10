@@ -1,115 +1,42 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/DaniilBaranov-UNVS/main/Intro3.png" alt="Daniil Baranov — Game &amp; XR Developer" width="100%"/>
+<img src="Intro3.png" alt="Daniil Baranov — Game &amp; XR Developer" width="100%"/>
+
+<img src="images/hero.png" width="100%" alt="About me. Game developer: Unity, Unreal, XR. I write gameplay code, design game UI and make games work in VR and on real hardware. Lead developer at Avos'Ka Games — our games won one marathon and took 3rd place at another."/>
+
+<img src="images/highlights.png" width="100%" alt="Highlights. Winner of CyberSmena: Moscow — Indonesia (Wings of Freedom). 3rd place at CyberSmena: Moscow — China (Luoyang Twins). Epic AI MegaJam 2026: Already On My Way, made together with RSale. Lead developer at Avos'Ka Games, an indie team of four."/>
+
+<img src="images/skills.png" width="100%" alt="What I do. Gameplay and AI, VR and MR, Unreal Engine 5, Unity tools, hardware integration, UI, 3D and teaching."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine 5"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Quest"/>
-<img src="https://img.shields.io/badge/OpenXR-5C2D91?style=flat-square" alt="OpenXR"/>
-<img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender"/>
+<img src="https://img.shields.io/badge/Unity_6-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 6"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<br/>
+<img src="https://img.shields.io/badge/Meta_Quest-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Quest"/>
+<img src="https://img.shields.io/badge/OpenXR-5C2D91?style=for-the-badge" alt="OpenXR"/>
+<img src="https://img.shields.io/badge/Epic_Online_Services-313131?style=for-the-badge&logo=epicgames&logoColor=white" alt="Epic Online Services"/>
+<img src="https://img.shields.io/badge/URP_·_HDRP-222C37?style=for-the-badge" alt="URP and HDRP"/>
+<img src="https://img.shields.io/badge/HLSL-5E2CA5?style=for-the-badge" alt="HLSL"/>
+<br/>
+<img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
+<img src="https://img.shields.io/badge/Substance_Painter-B50000?style=for-the-badge&logo=adobe&logoColor=white" alt="Substance Painter"/>
+<img src="https://img.shields.io/badge/Git_·_LFS-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Claude_Code_·_Codex-6B4FBB?style=for-the-badge" alt="Claude Code and Codex"/>
+
+<br/><br/>
+
+<img src="images/experience.png" width="100%" alt="Experience. Lab Assistant at RTU MIREA since April 2026: games and VR/MR projects, hardware integration, 3D assets, Unity course for junior students. Lead Developer at Avos'Ka Games since October 2026. Bachelor student at RTU MIREA, expected graduation 2028."/>
+
+<br/>
+
+<a href="https://avoska-games.tech"><img src="https://img.shields.io/badge/Studio-avoska--games.tech-7B6CF6?style=for-the-badge" alt="Studio website"/></a>
+<a href="https://avoska-games.itch.io"><img src="https://img.shields.io/badge/Play-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
+<a href="https://github.com/Avos-Ka-Games"><img src="https://img.shields.io/badge/Team-Avos--Ka--Games-181717?style=for-the-badge&logo=github&logoColor=white" alt="Avos'Ka Games on GitHub"/></a>
+
+<sub>My projects are pinned below.</sub>
 
 </div>
-
-## &nbsp;◆&nbsp; About
-
-I'm Daniil, a game developer from Moscow and a student at RTU MIREA.
-I write games in **Unity 6 / C#** and **Unreal Engine 5 / C++**, build VR and MR projects for Meta Quest
-and connect games to real hardware: steering wheels, motion platforms, haptic vests.
-
-I lead development at **[Avos'Ka Games](https://avoska-games.tech)**, an indie team of four.
-We make games at game jams and game marathons and keep working on them after.
-I also teach a Unity course for junior students at my university.
-
-## &nbsp;◆&nbsp; Awards and jams
-
-| | Event | Project |
-|:--|:--|:--|
-| **Winner** | International video game marathon "CyberSmena: Moscow — Indonesia", Skolkovo | [Wings of Freedom](https://github.com/DaniilBaranov-UNVS/wings-of-freedom) |
-| **3rd place** | International video game marathon "CyberSmena: Moscow — China", Skolkovo | [Luoyang Twins](https://github.com/DaniilBaranov-UNVS/luoyang-twins) |
-| **Collab** | Epic AI MegaJam 2026, a game made together with [RSale.net](https://rsale.net/en/blog/already-on-my-way-belgrade-rsale-epic-ai-megajam) (Serbia) | [Already On My Way](https://github.com/DaniilBaranov-UNVS/already-on-my-way) |
-
-## &nbsp;◆&nbsp; Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/already-on-my-way"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/already-on-my-way/main/images/cover.jpg" alt="Already On My Way"/></a>
-<b>Already On My Way</b> · Unreal Engine 5.8<br/>
-A courier comic from Belgrade for the Epic AI MegaJam 2026, made together with RSale.
-Parkour, bikes, skateboards and a story told through a video app.<br/>
-<sub>Gameplay, vehicles, UI · <a href="https://www.youtube.com/watch?v=wcpezr0hGG8">trailer</a> · <a href="https://avoska-games.itch.io/already-on-my-way">itch.io</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/luoyang-twins"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/luoyang-twins/main/images/cover.jpg" alt="Luoyang Twins"/></a>
-<b>Luoyang Twins</b> · Unreal Engine 5.8<br/>
-Co-op action game: two heroines defend a Russian-Chinese station near the Moon.
-Online co-op on Epic Online Services. 3rd place at CyberSmena: Moscow — China.<br/>
-<sub>Code and UI design: menus, lobby, HUD, loading screens</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/hockey-vr"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/hockey-vr/main/images/cover.jpg" alt="Hockey VR"/></a>
-<b>Hockey VR</b> · Unity 6 · Meta Quest 3<br/>
-Demo of a VR hockey simulator. Arcade mode: you are the goalie and stop shots with a glove and a blocker.<br/>
-<sub>Programming: XR setup, arena crowd, UI</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/wings-of-freedom"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/wings-of-freedom/main/images/landscape.jpg" alt="Wings of Freedom"/></a>
-<b>Wings of Freedom</b> · Unity 6 · HDRP<br/>
-Action game inspired by Javanese wayang shadow theatre, made in 3 days.
-Winner of CyberSmena: Moscow — Indonesia. After the marathon we ported it to Unreal Engine 5.8 with Lumen, Nanite and DLSS.<br/>
-<sub>Main menu, character controls, enemy and boss AI, tutorial, final cinematic · UE5 port: HUD, dialogues, menus, hit effects</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/SiegeOfShards"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/SiegeOfShards/main/Presentation/preview/PreviewGameplay.png" alt="Siege of Shards"/></a>
-<b>Siege of Shards</b> · Unity 6 · Meta Quest · MR<br/>
-Clash Royale-style MR strategy: the arena unfolds on your table, an AI opponent picks cards and tactics.<br/>
-<sub>Solo project</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/DaniilBaranov-UNVS/DriveRacingWWw"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/DriveRacingWWw/main/Preview/Gameplay1.png" alt="VR City Driving"/></a>
-<b>VR City Driving</b> · Unity 6 · PC VR<br/>
-Driving simulator you feel with your body: Logitech G29 wheel, 2DOF motion platform, bHaptics vest.<br/>
-<sub>Solo project</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<img src="images/scenesync.png" alt="SceneSync"/>
-<b>SceneSync</b> · Unity 6 Editor tool · C# / .NET<br/>
-Real-time collaborative scene editing for Unity: several people work in one scene and see each other's cameras,
-selections and changes live, like in Figma. Own session server for LAN and VPN, host migration, tasks and comments
-in the scene, AI agents through an MCP bridge. Used by our team.<br/>
-<sub>Solo project, my own product · source is private</sub>
-</td>
-</tr>
-</table>
-
-**More work**
-
-- **Tiger Fighting** · Unreal Engine 5.8 · C++ — a 3D fighting game in the spirit of Tekken for a client. I develop it alone: combat system, camera system, menus, HUD.
-- **NeuroLocomotion** · Unity · ML-Agents — research prototype: a procedural quadruped learns to walk with reinforcement learning.
-- **Unity course** — I teach Unity to junior students at RTU MIREA and made a 5-lesson reference project for the club.
-
-## &nbsp;◆&nbsp; Core expertise
-
-| Domain | Focus |
-|:-------|:------|
-| **Game development** | Gameplay code, enemy and boss AI, vehicles, parkour, game UI in Unity and Unreal Engine. |
-| **Multiplayer** | Online co-op on Epic Online Services: rooms, lobby, replication, a bot partner for solo play. |
-| **XR (VR / MR)** | Meta Quest and PC VR: mixed reality arenas, room scanning, XR menus, VR sports. |
-| **Hardware** | Wheels, motion platforms and haptic vests: telemetry and control logic for real devices. |
-| **Unity tools** | SceneSync for real-time co-editing, editor windows, inspectors and shaders for a commercial game. |
-| **3D art** | Modeling, sculpting, UV, texturing in Blender, ZBrush and Substance Painter. |
-| **AI in development** | Claude Code and Codex in agent mode, MCP servers for Unity, Unreal and Blender. |
-
-## &nbsp;◆&nbsp; Contact
-
-Studio: <a href="https://avoska-games.tech">avoska-games.tech</a> · Games: <a href="https://avoska-games.itch.io">avoska-games.itch.io</a> · Team: <a href="https://github.com/Avos-Ka-Games">Avos-Ka-Games</a>
