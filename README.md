@@ -62,8 +62,8 @@ Demo of a VR hockey simulator. Arcade mode: you are the goalie and stop shots wi
 <a href="https://github.com/DaniilBaranov-UNVS/wings-of-freedom"><img src="https://raw.githubusercontent.com/DaniilBaranov-UNVS/wings-of-freedom/main/images/landscape.jpg" alt="Wings of Freedom"/></a>
 <b>Wings of Freedom</b> · Unity 6 · HDRP<br/>
 Action game inspired by Javanese wayang shadow theatre, made in 3 days.
-Winner of CyberSmena: Moscow — Indonesia.<br/>
-<sub>Main menu, character controls, enemy and boss AI, tutorial, final cinematic</sub>
+Winner of CyberSmena: Moscow — Indonesia. After the marathon we ported it to Unreal Engine 5.8 with Lumen, Nanite and DLSS.<br/>
+<sub>Main menu, character controls, enemy and boss AI, tutorial, final cinematic · UE5 port: HUD, dialogues, menus, hit effects</sub>
 </td>
 </tr>
 <tr>
@@ -80,7 +80,23 @@ Driving simulator you feel with your body: Logitech G29 wheel, 2DOF motion platf
 <sub>Solo project</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="images/scenesync.png" alt="SceneSync"/>
+<b>SceneSync</b> · Unity 6 Editor tool · C# / .NET<br/>
+Real-time collaborative scene editing for Unity: several people work in one scene and see each other's cameras,
+selections and changes live, like in Figma. Own session server for LAN and VPN, host migration, tasks and comments
+in the scene, AI agents through an MCP bridge. Used by our team.<br/>
+<sub>Solo project, my own product · source is private</sub>
+</td>
+</tr>
 </table>
+
+**More work**
+
+- **Tiger Fighting** · Unreal Engine 5.8 · C++ — a 3D fighting game in the spirit of Tekken for a client. I develop it alone: combat system, camera system, menus, HUD.
+- **NeuroLocomotion** · Unity · ML-Agents — research prototype: a procedural quadruped learns to walk with reinforcement learning.
+- **Unity course** — I teach Unity to junior students at RTU MIREA and made a 5-lesson reference project for the club.
 
 ## &nbsp;◆&nbsp; Core expertise
 
@@ -90,7 +106,7 @@ Driving simulator you feel with your body: Logitech G29 wheel, 2DOF motion platf
 | **Multiplayer** | Online co-op on Epic Online Services: rooms, lobby, replication, a bot partner for solo play. |
 | **XR (VR / MR)** | Meta Quest and PC VR: mixed reality arenas, room scanning, XR menus, VR sports. |
 | **Hardware** | Wheels, motion platforms and haptic vests: telemetry and control logic for real devices. |
-| **Unity tools** | Editor windows, inspectors and shaders for a commercial game, Built-in and URP. |
+| **Unity tools** | SceneSync for real-time co-editing, editor windows, inspectors and shaders for a commercial game. |
 | **3D art** | Modeling, sculpting, UV, texturing in Blender, ZBrush and Substance Painter. |
 | **AI in development** | Claude Code and Codex in agent mode, MCP servers for Unity, Unreal and Blender. |
 
