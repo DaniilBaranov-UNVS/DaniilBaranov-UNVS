@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/gh-intro-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/gh-intro-light.png"/>
-  <img src="images/gh-intro-light.png" width="100%" alt="Daniil Baranov, game developer: Unity, Unreal, XR, Moscow. Open to work. I build games and XR experiences — from gameplay code to the last pixel of UI. Awards: 1st place at CyberSmena: Moscow — Indonesia, 3rd place at CyberSmena: Moscow — China, participant of Epic AI MegaJam. What I do: gameplay and AI, VR and MR, online co-op, game UI, editor tools, hardware. Stack: Unity 6, Unreal Engine 5, C#, C++, HLSL, Python, OpenXR, Meta XR SDK, XR Interaction Toolkit, URP, HDRP, Niagara, Cinemachine, Epic Online Services, Git, Blender, Substance Painter, Photoshop. AI: agentic coding, multi-agent workflows, MCP servers, generative assets. Co-founder and full-stack developer at Avos'Ka Games, a small indie studio of four."/>
+  <source media="(prefers-color-scheme: dark)" srcset="images/photozine-dark.webp"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/photozine-light.webp"/>
+  <img src="images/photozine-light.webp" width="100%" alt="Daniil Baranov, game developer. I build games in Unreal Engine and Unity, program gameplay and UI, build editor tools, and integrate XR hardware. At the International Game Marathon, my team placed first in Moscow–Indonesia and third in Moscow–China. We also entered the 2026 Epic AI MegaJam."/>
 </picture>
 
 <sub>
