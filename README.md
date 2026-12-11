@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/photozine-dark.webp"/>
   <source media="(prefers-color-scheme: light)" srcset="images/photozine-light.webp"/>
-  <img src="images/photozine-light.webp" width="100%" alt="Daniil Baranov, game developer. I build games in Unreal Engine and Unity, program gameplay and UI, build editor tools, and integrate XR hardware. At the International Game Marathon, my team placed first in Moscow–Indonesia and third in Moscow–China. We also entered the 2026 Epic AI MegaJam."/>
+  <img src="images/photozine-light.webp" width="560" alt="Daniil Baranov, game developer. I build games in Unreal Engine and Unity, program gameplay and UI, build editor tools, and integrate XR hardware. At the International Game Marathon, my team placed first in Moscow–Indonesia and third in Moscow–China. We also entered the 2026 Epic AI MegaJam."/>
 </picture>
 
 <sub>
